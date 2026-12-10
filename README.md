@@ -48,16 +48,6 @@ Acredito que cada linha de código é uma oportunidade de aprender, criar e tran
 - Draw.io
 - Modelagem de banco de dados
 
-## 🚀 Meus projetos
-
-| Projeto | Descrição |
-|---|---|
-| SecureCheck | Projeto de estudos em cibersegurança |
-| Fashion Style | Modelagem de banco de dados |
-| Sabor & Cia | Projeto em linguagem C |
-| CineControl | Sistema de gerenciamento de filmes |
-| Projetos Python | Aplicações desenvolvidas durante os estudos |
-
 ## 🔐 Atualmente estudando
 
 - Desenvolvimento JavaScript
